@@ -1,4 +1,4 @@
-Welcome to the tl1_tp3_2023-IvanDMir wiki!
+
 Puedes alojar documentación para tu repositorio en una wiki, para que otros puedan usar y colaborar con tu proyecto.
 Las wiki suelen usarse para agregar documentacion o recomendacion a tu repositorio con tal de que una persona que entre al repositorio tenga una cierta
 informacion sobre el proyecto en el que estas trabajando en dicho repo. Para acceder a ella, basta con ir a la barra del repositorio 
